@@ -17,7 +17,9 @@ Entwickelt für GT-4T2XS-120P mit Firmware V200.1.32. Andere Modelle können abw
 
 ## Installation
 
-1. Dieses Repository in HACS als benutzerdefiniertes Repository vom Typ Integration hinzufügen und installieren.
+[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=behrensmarius&repository=ha-goodtop-switch&category=integration)
+
+1. Auf den Button klicken, die eigene Home-Assistant-Adresse bestätigen und die Integration in HACS herunterladen. Ohne Button: `https://github.com/behrensmarius/ha-goodtop-switch` in HACS als benutzerdefiniertes Repository vom Typ Integration hinzufügen.
 2. Home Assistant neu starten.
 3. Unter **Einstellungen → Geräte & Dienste → Integration hinzufügen** nach „Goodtop Switch“ suchen, Adresse und Anmeldung des Switches eintragen.
 
